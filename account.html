@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2a5b">
+  <title>My account | TAPSHIPP</title>
+  <meta name="description" content="Sign in to see your TAPSHIPP orders, or track an order.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta property="og:site_name" content="TAPSHIPP">
+  <meta property="og:title" content="My account | TAPSHIPP">
+  <meta property="og:description" content="Sign in to see your TAPSHIPP orders, or track an order.">
+  <meta property="og:image" content="https://www.tapshipp.com/hero-banner.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="account">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap">
+    <div class="page-head"><span class="eyebrow">My account</span><h1>Your orders</h1><p>Sign in with your email to see every order you've placed — no password needed.</p></div>
+
+    <div id="acctSignedOut" class="acct-grid">
+      <section class="panel">
+        <h2>🔐 Sign in</h2>
+        <form id="emailForm">
+          <div class="field"><label for="l-email">Email used at checkout</label><input class="input" id="l-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <button class="btn btn-primary btn-block btn-lg" style="margin-top:14px" type="submit">Email me a code</button>
+        </form>
+        <form id="codeForm" class="hidden">
+          <p style="margin-top:0">Enter the 6-digit code we sent to <b id="codeSentTo"></b></p>
+          <input class="input otp" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required placeholder="••••••">
+          <button class="btn btn-primary btn-block btn-lg" style="margin-top:14px" type="submit">Sign in</button>
+          <button class="btn btn-ghost btn-block" type="button" id="changeEmail" style="margin-top:6px">Use a different email</button>
+        </form>
+        <div id="loginMsg" class="msg" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="panel" id="track" style="scroll-margin-top:140px">
+        <h2>📦 Track an order</h2>
+        <p class="muted" style="margin-top:-6px;font-size:14px">No sign-in needed — just your order ID and mobile number.</p>
+        <form id="trackForm">
+          <div class="form-grid">
+            <div class="field"><label for="t-id">Order ID</label><input class="input" id="t-id" name="orderId" required placeholder="TAP…" style="text-transform:uppercase"></div>
+            <div class="field"><label for="t-phone">Mobile number</label><input class="input" id="t-phone" name="phone" inputmode="numeric" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 digits"></div>
+          </div>
+          <button class="btn btn-outline btn-block" style="margin-top:14px" type="submit">Track order</button>
+        </form>
+        <div id="trackResult"></div>
+      </section>
+    </div>
+
+    <div id="acctSignedIn" class="hidden">
+      <section class="panel profile-bar">
+        <div class="avatar" id="acctAvatar">T</div>
+        <div style="flex:1;min-width:200px"><h2 style="margin:0" id="acctName"></h2><div class="muted" id="acctEmail" style="font-size:14px"></div></div>
+        <button class="btn btn-outline" type="button" id="signOut">Sign out</button>
+      </section>
+      <div class="acct-grid acct-main">
+        <section>
+          <div class="sec-head" style="margin:0"><h2 style="font-size:20px">Order history</h2><span class="muted" id="ordersCount"></span></div>
+          <div id="ordersList"></div>
+        </section>
+        <aside>
+          <div class="panel"><h2>📍 Saved address</h2><div id="acctAddress" style="font-size:14px"></div></div>
+          <div class="panel" style="margin-top:16px"><h2>💬 Need help?</h2><p class="muted" style="font-size:14px;margin-top:-6px">For returns or damaged items, submit a request with your Order ID and an unboxing video.</p>
+            <a class="btn btn-outline btn-block" href="https://docs.google.com/forms/d/e/1FAIpQLSd2cRMRgKp8Gcm7FqmXLo8nlB10rvt4RDgjiMleQ8uYyAydCQ/viewform?usp=dialog" target="_blank" rel="noopener">Open Help Desk</a></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p style="text-align:center;padding:20px">Please enable JavaScript to shop on TAPSHIPP.</p></noscript>
+</body>
+</html>

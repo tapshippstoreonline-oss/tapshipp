@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2a5b">
+  <title>TAPSHIPP | Shop smart. Live better.</title>
+  <meta name="description" content="Shop electronics, home & lifestyle finds at great prices on TAPSHIPP. Secure Razorpay payments and free delivery.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta property="og:site_name" content="TAPSHIPP">
+  <meta property="og:title" content="TAPSHIPP | Shop smart. Live better.">
+  <meta property="og:description" content="Shop electronics, home & lifestyle finds at great prices on TAPSHIPP. Secure Razorpay payments and free delivery.">
+  <meta property="og:image" content="https://www.tapshipp.com/hero-banner.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="home">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap">
+    <section class="hero" id="hero" aria-label="Current offers"><a href="#products"><img src="hero-banner.jpg" alt="TAPSHIPP sale — big deals, better finds. Shop now." width="2158" height="729" fetchpriority="high"></a></section>
+
+    <section class="section" id="catSection">
+      <div class="sec-head"><div><span class="eyebrow">Browse your way</span><h2>Shop by category</h2></div></div>
+      <div class="cat-tiles" id="catTiles"></div>
+    </section>
+
+    <section class="section hidden" id="featuredSection">
+      <div class="sec-head"><div><span class="eyebrow">Top picks</span><h2>Featured deals</h2></div></div>
+      <div class="grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="section" id="products" style="scroll-margin-top:140px">
+      <nav class="crumbs hidden" id="listCrumbs" aria-label="Breadcrumb"></nav>
+      <div class="sec-head"><div><span class="eyebrow" id="listEyebrow">Handpicked for you</span><h2 id="listTitle">Explore our products</h2></div></div>
+      <div class="chips hidden" id="subChips"></div>
+      <div class="toolbar">
+        <span class="count" id="resultCount" aria-live="polite"></span>
+        <div class="tools">
+          <label class="switch"><input type="checkbox" id="inStock"> In stock only</label>
+          <select id="sortSelect" class="select" aria-label="Sort products">
+            <option value="featured">Recommended</option><option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option><option value="discount">Biggest discount</option><option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="productGrid"></div>
+      <div class="state hidden" id="emptyState"><div class="big">🔍</div><h3>No products found</h3><p id="emptyText">Try another search or category.</p><button class="btn btn-primary" type="button" id="clearFilters">Show all products</button></div>
+    </section>
+
+    <section class="section trust" aria-label="Why shop with us">
+      <div><span class="ti">🔒</span><span><b>Secure payments</b><small>UPI, cards & netbanking via Razorpay</small></span></div>
+      <div><span class="ti">🚚</span><span><b class="trust-delivery">Free delivery</b><small>Straight to your doorstep</small></span></div>
+      <div><span class="ti">↩️</span><span><b>Easy replacement</b><small>5 days for damaged or wrong items</small></span></div>
+      <div><span class="ti">💬</span><span><b>Real support</b><small>WhatsApp, email & Help Desk</small></span></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p style="text-align:center;padding:20px">Please enable JavaScript to shop on TAPSHIPP.</p></noscript>
+</body>
+</html>
